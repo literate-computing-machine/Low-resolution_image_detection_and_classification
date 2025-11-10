@@ -1,0 +1,1752 @@
+[2025-06-18 11:42:15] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:42:15] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:42:18] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:42:18] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:42:22] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:42:22] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:42:27] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:42:27] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_1_2.jpg
+--------------------------------------------------
+[2025-06-18 11:42:30] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:42:30] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:42:33] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:42:33] File: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image0\image0傾斜公版 (islab)\image0_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:43:22] File: AES_img\paper_data\image0\image0近拍公版 (islab)\image0_2_1.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 11:43:22] File: AES_img\paper_data\image0\image0近拍公版 (islab)\image0_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image0\image0近拍公版 (islab)\image0_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:43:26] File: AES_img\paper_data\image0\image0近拍公版 (islab)\image0_2_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 11:43:26] File: AES_img\paper_data\image0\image0近拍公版 (islab)\image0_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image0\image0近拍公版 (islab)\image0_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:44:18] File: AES_img\paper_data\image0\image0遠拍公版 (islab)\image0_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:18] File: AES_img\paper_data\image0\image0遠拍公版 (islab)\image0_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image0\image0遠拍公版 (islab)\image0_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:44:22] File: AES_img\paper_data\image0\image0遠拍公版 (islab)\image0_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:22] File: AES_img\paper_data\image0\image0遠拍公版 (islab)\image0_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image0\image0遠拍公版 (islab)\image0_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:44:26] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:26] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:44:30] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:30] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:44:34] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_0_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:34] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_0_3.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_0_3.jpg
+--------------------------------------------------
+[2025-06-18 11:44:38] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_1_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:38] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_1_1.JPG
+Error: 處理失敗: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_1_1.JPG
+--------------------------------------------------
+[2025-06-18 11:44:43] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_1_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:43] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_1_2.JPG
+Error: 處理失敗: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_1_2.JPG
+--------------------------------------------------
+[2025-06-18 11:44:46] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:46] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:44:50] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:50] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:44:53] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_3_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:53] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_3_1.jpg
+--------------------------------------------------
+[2025-06-18 11:44:57] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_3_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:44:57] File: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1傾斜公版 (islab)\image1_3_2.jpg
+--------------------------------------------------
+[2025-06-18 11:47:02] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:02] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:47:06] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_0_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:06] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_0_3.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_0_3.jpg
+--------------------------------------------------
+[2025-06-18 11:47:11] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_1_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:11] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_1_1.JPG
+Error: 處理失敗: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_1_1.JPG
+--------------------------------------------------
+[2025-06-18 11:47:15] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_1_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:15] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_1_2.JPG
+Error: 處理失敗: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_1_2.JPG
+--------------------------------------------------
+[2025-06-18 11:47:19] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:19] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:47:22] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:22] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:47:26] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_3_1.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:47:26] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_3_1.jpg
+--------------------------------------------------
+[2025-06-18 11:47:29] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_3_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:29] File: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image1\image1遠拍公版 (islab)\image1_3_2.jpg
+--------------------------------------------------
+[2025-06-18 11:47:33] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:33] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:47:38] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:38] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:47:42] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:42] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:47:46] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:46] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_1_2.jpg
+--------------------------------------------------
+[2025-06-18 11:47:50] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_2_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:50] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_2_1.JPG
+Error: 處理失敗: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_2_1.JPG
+--------------------------------------------------
+[2025-06-18 11:47:55] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_2_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:55] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_2_2.JPG
+Error: 處理失敗: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_2_2.JPG
+--------------------------------------------------
+[2025-06-18 11:47:58] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_3_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:47:58] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_3_1.jpg
+--------------------------------------------------
+[2025-06-18 11:48:02] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_3_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:48:02] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_3_2.jpg
+--------------------------------------------------
+[2025-06-18 11:48:06] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_4_1.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:48:06] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_4_1.jpeg
+Error: 處理失敗: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_4_1.jpeg
+--------------------------------------------------
+[2025-06-18 11:48:10] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_4_2.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:48:10] File: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_4_2.jpeg
+Error: 處理失敗: AES_img\paper_data\image10\image10傾斜公版 (islab)\image10_4_2.jpeg
+--------------------------------------------------
+[2025-06-18 11:49:04] File: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_2_1.JPEG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:49:04] File: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_2_1.JPEG
+Error: 處理失敗: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_2_1.JPEG
+--------------------------------------------------
+[2025-06-18 11:49:08] File: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_2_2.JPEG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:49:08] File: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_2_2.JPEG
+Error: 處理失敗: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_2_2.JPEG
+--------------------------------------------------
+[2025-06-18 11:49:25] File: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_3_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 11:49:25] File: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_3_2.jpg
+--------------------------------------------------
+[2025-06-18 11:49:29] File: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_4_1.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:49:29] File: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_4_1.jpeg
+Error: 處理失敗: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_4_1.jpeg
+--------------------------------------------------
+[2025-06-18 11:49:33] File: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_4_2.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:49:33] File: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_4_2.jpeg
+Error: 處理失敗: AES_img\paper_data\image10\image10近拍公版 (islab)\image10_4_2.jpeg
+--------------------------------------------------
+[2025-06-18 11:49:38] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:49:38] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:49:42] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_0_２.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:49:42] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_0_２.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_0_２.jpg
+--------------------------------------------------
+[2025-06-18 11:49:46] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:49:46] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:49:50] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:49:50] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_1_2.jpg
+--------------------------------------------------
+[2025-06-18 11:50:23] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_3_1 .jpg
+Error: 處理圖像時發生錯誤: [Errno 2] No such file or directory: 'AES_img_split\\paper_data\\image10\\image10遠拍公版 (islab)\\image10_3_1 \\0001.jpg'
+--------------------------------------------------
+[2025-06-18 11:50:23] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_3_1 .jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_3_1 .jpg
+--------------------------------------------------
+[2025-06-18 11:50:30] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_3_2 .jpg
+Error: 處理圖像時發生錯誤: [Errno 2] No such file or directory: 'AES_img_split\\paper_data\\image10\\image10遠拍公版 (islab)\\image10_3_2 \\0001.jpg'
+--------------------------------------------------
+[2025-06-18 11:50:30] File: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_3_2 .jpg
+Error: 處理失敗: AES_img\paper_data\image10\image10遠拍公版 (islab)\image10_3_2 .jpg
+--------------------------------------------------
+[2025-06-18 11:50:59] File: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_0_1.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:50:59] File: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:51:02] File: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_0_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:51:02] File: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:51:06] File: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_1_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:51:06] File: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_1_1.JPG
+Error: 處理失敗: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_1_1.JPG
+--------------------------------------------------
+[2025-06-18 11:51:10] File: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_1_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:51:10] File: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_1_2.JPG
+Error: 處理失敗: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_1_2.JPG
+--------------------------------------------------
+[2025-06-18 11:51:27] File: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_2_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:51:27] File: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_2_2.JPG
+Error: 處理失敗: AES_img\paper_data\image11\image11傾斜公版 (islab)\image11_2_2.JPG
+--------------------------------------------------
+[2025-06-18 11:52:44] File: AES_img\paper_data\image11\image11遠拍公版 (islab)\image11_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:52:44] File: AES_img\paper_data\image11\image11遠拍公版 (islab)\image11_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image11\image11遠拍公版 (islab)\image11_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:52:47] File: AES_img\paper_data\image11\image11遠拍公版 (islab)\image11_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:52:47] File: AES_img\paper_data\image11\image11遠拍公版 (islab)\image11_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image11\image11遠拍公版 (islab)\image11_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:53:17] File: AES_img\paper_data\image11\image11遠拍公版 (islab)\image11_2_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:53:17] File: AES_img\paper_data\image11\image11遠拍公版 (islab)\image11_2_1.JPG
+Error: 處理失敗: AES_img\paper_data\image11\image11遠拍公版 (islab)\image11_2_1.JPG
+--------------------------------------------------
+[2025-06-18 11:53:33] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:53:33] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:53:36] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:53:36] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:53:39] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:53:39] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:53:43] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:53:43] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_1_2.jpg
+--------------------------------------------------
+[2025-06-18 11:53:46] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:53:46] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:53:50] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:53:50] File: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12傾斜公版 (islab)\image12_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:53:53] File: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:53:53] File: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:53:56] File: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_0_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:53:56] File: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:54:00] File: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:54:00] File: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:54:14] File: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_2_1.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 11:54:14] File: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:54:18] File: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_2_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:54:18] File: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12近拍公版 (islab)\image12_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:54:21] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:54:21] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:54:24] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:54:24] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:54:29] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_1_1.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 11:54:29] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:54:32] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_1_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:54:32] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_1_2.jpg
+--------------------------------------------------
+[2025-06-18 11:54:35] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:54:35] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:54:39] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:54:39] File: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image12\image12遠拍公版 (islab)\image12_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:54:43] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:54:43] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_1.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_1.jpg
+--------------------------------------------------
+[2025-06-18 11:54:47] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:54:47] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:54:50] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:54:50] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_1_2.jpg
+--------------------------------------------------
+[2025-06-18 11:54:55] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:54:55] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_2.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_2.jpg
+--------------------------------------------------
+[2025-06-18 11:54:58] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_2_1斜拍.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:54:58] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_2_1斜拍.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_2_1斜拍.jpg
+--------------------------------------------------
+[2025-06-18 11:55:01] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_2_2斜拍.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:55:01] File: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_2_2斜拍.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13傾斜公版 (islab)\image13_2_2斜拍.jpg
+--------------------------------------------------
+[2025-06-18 11:55:20] File: AES_img\paper_data\image13\image13近拍公版 (islab)\image13_0_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 11:55:20] File: AES_img\paper_data\image13\image13近拍公版 (islab)\image13_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13近拍公版 (islab)\image13_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:55:23] File: AES_img\paper_data\image13\image13近拍公版 (islab)\image13_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:55:23] File: AES_img\paper_data\image13\image13近拍公版 (islab)\image13_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13近拍公版 (islab)\image13_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:55:27] File: AES_img\paper_data\image13\image13近拍公版 (islab)\image13_1_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 11:55:27] File: AES_img\paper_data\image13\image13近拍公版 (islab)\image13_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13近拍公版 (islab)\image13_1_2.jpg
+--------------------------------------------------
+[2025-06-18 11:55:56] File: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_0_1.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 11:55:56] File: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:56:11] File: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_1_1.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:56:11] File: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:56:26] File: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:56:26] File: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:56:29] File: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:56:29] File: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image13\image13遠拍公版 (islab)\image13_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:56:33] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:56:33] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:56:36] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:56:36] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:56:40] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_1_1.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:56:40] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:56:43] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:56:43] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_1_2.jpg
+--------------------------------------------------
+[2025-06-18 11:56:46] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:56:46] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:56:50] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:56:50] File: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14傾斜公版 (islab)\image14_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:57:41] File: AES_img\paper_data\image14\image14近拍公版 (islab)\image14_2_1.jpg
+Error: Split失敗，錯誤碼: 4
+--------------------------------------------------
+[2025-06-18 11:57:41] File: AES_img\paper_data\image14\image14近拍公版 (islab)\image14_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14近拍公版 (islab)\image14_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:57:56] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:57:56] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:58:00] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_0_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 11:58:00] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:58:04] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:58:04] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:58:07] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:58:07] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_1_2.jpg
+--------------------------------------------------
+[2025-06-18 11:58:11] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_2_1.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:58:11] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:58:15] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_2_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:58:15] File: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image14\image14遠拍公版 (islab)\image14_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:58:18] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:58:18] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_0_1.jpg
+--------------------------------------------------
+[2025-06-18 11:58:22] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:58:22] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_0_2.jpg
+--------------------------------------------------
+[2025-06-18 11:58:25] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_0_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:58:25] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_0_3.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_0_3.jpg
+--------------------------------------------------
+[2025-06-18 11:58:28] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:58:28] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_1_1.jpg
+--------------------------------------------------
+[2025-06-18 11:58:32] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_1_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 11:58:32] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_1_2.jpg
+--------------------------------------------------
+[2025-06-18 11:58:35] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_1_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:58:35] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_1_3.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_1_3.jpg
+--------------------------------------------------
+[2025-06-18 11:58:40] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:58:40] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_2_1.jpg
+--------------------------------------------------
+[2025-06-18 11:58:44] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:58:44] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_2_2.jpg
+--------------------------------------------------
+[2025-06-18 11:58:49] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_2_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 11:58:49] File: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_2_3.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15傾斜公版 (islab)\image15_2_3.jpg
+--------------------------------------------------
+[2025-06-18 12:00:46] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:00:46] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:00:51] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_0_3.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:00:51] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_0_3.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_0_3.jpg
+--------------------------------------------------
+[2025-06-18 12:00:55] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_1_1.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:00:55] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:00:58] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_1_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:00:58] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:01:02] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_1_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:01:02] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_1_3.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_1_3.jpg
+--------------------------------------------------
+[2025-06-18 12:01:06] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_2_1.jpg
+Error: Split失敗，錯誤碼: 4
+--------------------------------------------------
+[2025-06-18 12:01:06] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:01:10] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_2_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:01:10] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:01:18] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_2_3.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:01:18] File: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_2_3.jpg
+Error: 處理失敗: AES_img\paper_data\image15\image15遠拍公版 (islab)\image15_2_3.jpg
+--------------------------------------------------
+[2025-06-18 12:01:22] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:01:22] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:01:25] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:01:25] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:01:28] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:01:28] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:01:32] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:01:32] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:01:35] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:01:35] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:01:38] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:01:38] File: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16傾斜公版 (islab)\image16_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:02:27] File: AES_img\paper_data\image16\image16近拍公版 (islab)\image16_2_1.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:02:27] File: AES_img\paper_data\image16\image16近拍公版 (islab)\image16_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16近拍公版 (islab)\image16_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:02:30] File: AES_img\paper_data\image16\image16近拍公版 (islab)\image16_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:02:30] File: AES_img\paper_data\image16\image16近拍公版 (islab)\image16_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16近拍公版 (islab)\image16_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:02:34] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:02:34] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_1.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_1.jpg
+--------------------------------------------------
+[2025-06-18 12:02:37] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_16_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:02:37] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_16_1.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_16_1.jpg
+--------------------------------------------------
+[2025-06-18 12:02:41] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_16_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:02:41] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_16_2.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_16_2.jpg
+--------------------------------------------------
+[2025-06-18 12:02:45] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:02:45] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:02:48] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_1_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:02:48] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:02:52] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:02:52] File: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_2.jpg
+Error: 處理失敗: AES_img\paper_data\image16\image16遠拍公版 (islab)\image16_2.jpg
+--------------------------------------------------
+[2025-06-18 12:02:55] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:02:55] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:02:59] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:02:59] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:03:02] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_0_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:03:02] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_0_3.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_0_3.jpg
+--------------------------------------------------
+[2025-06-18 12:03:05] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:03:05] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:03:09] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:03:09] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:03:12] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_1_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:03:12] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_1_3.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_1_3.jpg
+--------------------------------------------------
+[2025-06-18 12:03:17] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:03:17] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:03:21] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:03:21] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:03:26] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_2_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:03:26] File: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_2_3.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17傾斜公版 (islab)\image17_2_3.jpg
+--------------------------------------------------
+[2025-06-18 12:04:03] File: AES_img\paper_data\image17\image17近拍公版 (islab)\image17_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:04:03] File: AES_img\paper_data\image17\image17近拍公版 (islab)\image17_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17近拍公版 (islab)\image17_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:04:18] File: AES_img\paper_data\image17\image17近拍公版 (islab)\image17_1_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:04:18] File: AES_img\paper_data\image17\image17近拍公版 (islab)\image17_1_3.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17近拍公版 (islab)\image17_1_3.jpg
+--------------------------------------------------
+[2025-06-18 12:05:05] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:05:05] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:05:08] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_0_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:05:08] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_0_3.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_0_3.jpg
+--------------------------------------------------
+[2025-06-18 12:05:12] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_1_1.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:05:12] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:05:16] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:05:16] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:05:19] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_1_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:05:19] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_1_3.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_1_3.jpg
+--------------------------------------------------
+[2025-06-18 12:05:24] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_2_1.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:05:24] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:05:28] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_2_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:05:28] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:05:33] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_2_3.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:05:33] File: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_2_3.jpg
+Error: 處理失敗: AES_img\paper_data\image17\image17遠拍公版 (islab)\image17_2_3.jpg
+--------------------------------------------------
+[2025-06-18 12:05:37] File: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_0_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:05:37] File: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_0_1.JPG
+Error: 處理失敗: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_0_1.JPG
+--------------------------------------------------
+[2025-06-18 12:05:40] File: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_0_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:05:40] File: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_0_2.JPG
+Error: 處理失敗: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_0_2.JPG
+--------------------------------------------------
+[2025-06-18 12:06:09] File: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:06:09] File: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:06:13] File: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:06:13] File: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image18\image18傾斜公版 (islab)\image18_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:08:41] File: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:08:41] File: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:08:46] File: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:08:46] File: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:09:14] File: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:09:14] File: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:09:17] File: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:09:17] File: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image19\image19傾斜公版 (islab)\image19_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:10:10] File: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:10:10] File: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:10:15] File: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:10:15] File: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:10:43] File: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:10:43] File: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:10:47] File: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:10:47] File: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image19\image19遠拍公版 (islab)\image19_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:10:50] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:10:50] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:10:53] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:10:53] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:10:58] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_1_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:10:58] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_1_1.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_1_1.JPG
+--------------------------------------------------
+[2025-06-18 12:11:02] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_1_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:11:02] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_1_2.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_1_2.JPG
+--------------------------------------------------
+[2025-06-18 12:11:07] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_2_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:11:07] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_2_1.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_2_1.JPG
+--------------------------------------------------
+[2025-06-18 12:11:11] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_2_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:11:11] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_2_2.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_2_2.JPG
+--------------------------------------------------
+[2025-06-18 12:11:15] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_3_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:11:15] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_3_1.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_3_1.JPG
+--------------------------------------------------
+[2025-06-18 12:11:20] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_3_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:11:20] File: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_3_2.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2傾斜公版 (islab)\image2_3_2.JPG
+--------------------------------------------------
+[2025-06-18 12:13:01] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:01] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:13:05] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:05] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:13:09] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_1_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:09] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_1_1.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_1_1.JPG
+--------------------------------------------------
+[2025-06-18 12:13:14] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_1_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:14] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_1_2.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_1_2.JPG
+--------------------------------------------------
+[2025-06-18 12:13:18] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_2_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:18] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_2_1.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_2_1.JPG
+--------------------------------------------------
+[2025-06-18 12:13:22] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_2_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:22] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_2_2.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_2_2.JPG
+--------------------------------------------------
+[2025-06-18 12:13:27] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_3_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:27] File: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_3_1.JPG
+Error: 處理失敗: AES_img\paper_data\image2\image2遠拍公版 (islab)\image2_3_1.JPG
+--------------------------------------------------
+[2025-06-18 12:13:43] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:43] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:13:48] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:48] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:13:51] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:51] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:13:55] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:55] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:13:58] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:13:58] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:14:01] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:14:01] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:14:06] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_3_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:14:06] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_3_1.jpg
+--------------------------------------------------
+[2025-06-18 12:14:10] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_3_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:14:10] File: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3傾斜公版 (islab)\image3_3_2.jpg
+--------------------------------------------------
+[2025-06-18 12:16:29] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:16:29] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:16:34] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_0_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:16:34] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:16:37] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:16:37] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:16:41] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_1_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:16:41] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:16:44] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:16:44] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:16:48] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:16:48] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:17:00] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_3_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:17:00] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_3_2.jpg
+--------------------------------------------------
+[2025-06-18 12:17:05] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_4_1.jpg
+Error: Split失敗，錯誤碼: 4
+--------------------------------------------------
+[2025-06-18 12:17:05] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_4_1.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_4_1.jpg
+--------------------------------------------------
+[2025-06-18 12:17:09] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_4_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:17:09] File: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_4_2.jpg
+Error: 處理失敗: AES_img\paper_data\image3\image3遠拍公版 (islab)\image3_4_2.jpg
+--------------------------------------------------
+[2025-06-18 12:17:15] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_0_1.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:17:15] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_0_1.jpeg
+Error: 處理失敗: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_0_1.jpeg
+--------------------------------------------------
+[2025-06-18 12:17:20] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_0_2.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:17:20] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_0_2.jpeg
+Error: 處理失敗: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_0_2.jpeg
+--------------------------------------------------
+[2025-06-18 12:17:24] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:17:24] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:17:28] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:17:28] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:17:33] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:17:33] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:17:37] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:17:37] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:17:40] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_3_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:17:40] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_3_1.jpg
+--------------------------------------------------
+[2025-06-18 12:17:44] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_3_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:17:44] File: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4傾斜公版 (islab)\image4_3_2.jpg
+--------------------------------------------------
+[2025-06-18 12:17:50] File: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_0_1.jpeg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:17:50] File: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_0_1.jpeg
+Error: 處理失敗: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_0_1.jpeg
+--------------------------------------------------
+[2025-06-18 12:18:44] File: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:18:44] File: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:18:48] File: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_3_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:18:48] File: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_3_1.jpg
+--------------------------------------------------
+[2025-06-18 12:18:51] File: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_3_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:18:51] File: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4近拍公版 (islab)\image4_3_2.jpg
+--------------------------------------------------
+[2025-06-18 12:18:57] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_0_1.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:18:57] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_0_1.jpeg
+Error: 處理失敗: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_0_1.jpeg
+--------------------------------------------------
+[2025-06-18 12:19:14] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:19:14] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:19:18] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:19:18] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:19:23] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:19:23] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:19:27] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:19:27] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:19:31] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_3_1.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:19:31] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_3_1.jpg
+--------------------------------------------------
+[2025-06-18 12:19:34] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_3_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:19:34] File: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image4\image4遠拍公版 (islab)\image4_3_2.jpg
+--------------------------------------------------
+[2025-06-18 12:19:39] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:19:39] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:19:44] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_0_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:19:44] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:19:47] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:19:47] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:19:50] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:19:50] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:19:54] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_2_1.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:19:54] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:19:57] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:19:57] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:20:03] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_3_1.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:20:03] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_3_1.jpeg
+Error: 處理失敗: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_3_1.jpeg
+--------------------------------------------------
+[2025-06-18 12:20:09] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_3_2.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:20:09] File: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_3_2.jpeg
+Error: 處理失敗: AES_img\paper_data\image5\image5傾斜公版 (islab)\image5_3_2.jpeg
+--------------------------------------------------
+[2025-06-18 12:21:26] File: AES_img\paper_data\image5\image5近拍公版 (islab)\image5_3_1.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:21:26] File: AES_img\paper_data\image5\image5近拍公版 (islab)\image5_3_1.jpeg
+Error: 處理失敗: AES_img\paper_data\image5\image5近拍公版 (islab)\image5_3_1.jpeg
+--------------------------------------------------
+[2025-06-18 12:21:44] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:21:44] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_1.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_1.jpg
+--------------------------------------------------
+[2025-06-18 12:21:47] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:21:47] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:21:50] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:21:50] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:22:09] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_3_1遠拍公版.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:09] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_3_1遠拍公版.jpeg
+Error: 處理失敗: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_3_1遠拍公版.jpeg
+--------------------------------------------------
+[2025-06-18 12:22:15] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_3_2遠拍公版.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:15] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_3_2遠拍公版.jpeg
+Error: 處理失敗: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5_3_2遠拍公版.jpeg
+--------------------------------------------------
+[2025-06-18 12:22:18] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5遠拍_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:18] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5遠拍_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5遠拍_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:22:22] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5遠拍_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:22] File: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5遠拍_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image5\image5遠拍公版 (islab)\image5遠拍_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:22:26] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:26] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:22:30] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:30] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:22:34] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:34] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:22:38] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:38] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:22:42] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_2_1.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:42] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_2_1.jpeg
+Error: 處理失敗: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_2_1.jpeg
+--------------------------------------------------
+[2025-06-18 12:22:47] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_2_2.jpeg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:47] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_2_2.jpeg
+Error: 處理失敗: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_2_2.jpeg
+--------------------------------------------------
+[2025-06-18 12:22:51] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_3_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:51] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_3_1.jpg
+--------------------------------------------------
+[2025-06-18 12:22:56] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_3_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:22:56] File: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6傾斜公版 (islab)\image6_3_2.jpg
+--------------------------------------------------
+[2025-06-18 12:24:11] File: AES_img\paper_data\image6\image6近拍公版 (islab)\image6_3_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:24:11] File: AES_img\paper_data\image6\image6近拍公版 (islab)\image6_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6近拍公版 (islab)\image6_3_1.jpg
+--------------------------------------------------
+[2025-06-18 12:24:26] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_0_1.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:24:26] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:24:31] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_0_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:24:31] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:24:34] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:24:34] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:24:38] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:24:38] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:24:48] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_2_2.jpeg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:24:48] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_2_2.jpeg
+Error: 處理失敗: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_2_2.jpeg
+--------------------------------------------------
+[2025-06-18 12:24:53] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_3_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:24:53] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_3_1.jpg
+--------------------------------------------------
+[2025-06-18 12:24:58] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_3_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:24:58] File: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image6\image6遠拍公版 (islab)\image6_3_2.jpg
+--------------------------------------------------
+[2025-06-18 12:25:02] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:25:02] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:25:07] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:25:07] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:25:11] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_0_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:25:11] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_0_3.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_0_3.jpg
+--------------------------------------------------
+[2025-06-18 12:25:15] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:25:15] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:25:19] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:25:19] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:25:24] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_1_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:25:24] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_1_3.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_1_3.jpg
+--------------------------------------------------
+[2025-06-18 12:25:28] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:25:28] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:25:32] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:25:32] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:25:36] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_2_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:25:36] File: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_2_3.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7傾斜公版 (islab)\image7_2_3.jpg
+--------------------------------------------------
+[2025-06-18 12:27:30] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_0_1.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:27:30] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:27:35] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_0_2.jpg
+Error: Split失敗，錯誤碼: 6
+--------------------------------------------------
+[2025-06-18 12:27:35] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:27:40] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_0_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:27:40] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_0_3.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_0_3.jpg
+--------------------------------------------------
+[2025-06-18 12:28:11] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_1_3.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:28:11] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_1_3.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_1_3.jpg
+--------------------------------------------------
+[2025-06-18 12:28:15] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:28:15] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:28:19] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:28:19] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:28:23] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_2_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:28:23] File: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_2_3.jpg
+Error: 處理失敗: AES_img\paper_data\image7\image7遠拍公版 (islab)\image7_2_3.jpg
+--------------------------------------------------
+[2025-06-18 12:28:27] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:28:27] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:28:30] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:28:30] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:28:34] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:28:34] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:28:39] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:28:39] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:28:43] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:28:43] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:28:46] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:28:46] File: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8傾斜公版 (islab)\image8_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:30:03] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:03] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:30:07] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:07] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:30:11] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_1_1.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:30:11] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:30:16] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_1_2.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:30:16] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:30:20] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_2_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:20] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_2_1.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_2_1.jpg
+--------------------------------------------------
+[2025-06-18 12:30:25] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_2_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:25] File: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_2_2.jpg
+Error: 處理失敗: AES_img\paper_data\image8\image8遠拍公版 (islab)\image8_2_2.jpg
+--------------------------------------------------
+[2025-06-18 12:30:29] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_0_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:29] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_0_1.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_0_1.jpg
+--------------------------------------------------
+[2025-06-18 12:30:33] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_0_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:33] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_0_2.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_0_2.jpg
+--------------------------------------------------
+[2025-06-18 12:30:38] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_0_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:38] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_0_3.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_0_3.jpg
+--------------------------------------------------
+[2025-06-18 12:30:41] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:41] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:30:45] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:45] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:30:48] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_1_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:48] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_1_3.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_1_3.jpg
+--------------------------------------------------
+[2025-06-18 12:30:52] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_2_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:52] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_2_1.JPG
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_2_1.JPG
+--------------------------------------------------
+[2025-06-18 12:30:56] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_2_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:30:56] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_2_2.JPG
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_2_2.JPG
+--------------------------------------------------
+[2025-06-18 12:31:00] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_2_3.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:31:00] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_2_3.JPG
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_2_3.JPG
+--------------------------------------------------
+[2025-06-18 12:31:05] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_3_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:31:05] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_3_1.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_3_1.jpg
+--------------------------------------------------
+[2025-06-18 12:31:09] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_3_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:31:09] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_3_2.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_3_2.jpg
+--------------------------------------------------
+[2025-06-18 12:31:13] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_3_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:31:13] File: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_3_3.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9傾斜公版 (islab)\image9_3_3.jpg
+--------------------------------------------------
+[2025-06-18 12:32:17] File: AES_img\paper_data\image9\image9近拍公版 (islab)\image9_1_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:32:17] File: AES_img\paper_data\image9\image9近拍公版 (islab)\image9_1_3.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9近拍公版 (islab)\image9_1_3.jpg
+--------------------------------------------------
+[2025-06-18 12:34:10] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_1_1.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:34:10] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_1_1.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_1_1.jpg
+--------------------------------------------------
+[2025-06-18 12:34:13] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_1_2.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:34:13] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_1_2.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_1_2.jpg
+--------------------------------------------------
+[2025-06-18 12:34:16] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_1_3.jpg
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:34:16] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_1_3.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_1_3.jpg
+--------------------------------------------------
+[2025-06-18 12:34:20] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_2_1.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:34:20] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_2_1.JPG
+Error: 處理失敗: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_2_1.JPG
+--------------------------------------------------
+[2025-06-18 12:34:25] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_2_2.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:34:25] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_2_2.JPG
+Error: 處理失敗: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_2_2.JPG
+--------------------------------------------------
+[2025-06-18 12:34:29] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_2_3.JPG
+Error: Split失敗，錯誤碼: 1
+--------------------------------------------------
+[2025-06-18 12:34:29] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_2_3.JPG
+Error: 處理失敗: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_2_3.JPG
+--------------------------------------------------
+[2025-06-18 12:35:00] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_3_3.jpg
+Error: Split失敗，錯誤碼: 8
+--------------------------------------------------
+[2025-06-18 12:35:00] File: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_3_3.jpg
+Error: 處理失敗: AES_img\paper_data\image9\image9遠拍公版 (islab)\image9_3_3.jpg
+--------------------------------------------------

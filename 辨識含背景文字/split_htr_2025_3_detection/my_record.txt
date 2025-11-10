@@ -1,0 +1,9 @@
+成功: 167 個檔案 失敗: 292 個檔案 總計: 459 個檔案
+總花費時間: 00時52分59秒
+總Split時間: 00時19分30秒
+總HTR時間: 00時09分09秒
+平均每張Split時間: 00時00分07秒
+平均每張HTR時間: 00時00分03秒
+Split GPU使用率: 無法獲取GPU使用率（需要NVIDIA GPU和nvidia-smi）
+HTR GPU使用率: 無法獲取GPU使用率（需要NVIDIA GPU和nvidia-smi）
+VRAM 2G
